@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "NPTEL Next Video Fast-Forward",
+  "version": "1.0",
+  "description": "Adds a floating 'Next' button that syncs with your sidebar links.",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["*://onlinecourses.nptel.ac.in/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
