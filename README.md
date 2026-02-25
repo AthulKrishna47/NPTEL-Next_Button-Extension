@@ -16,6 +16,18 @@ I built a lightweight **Edge extension** that injects a floating **"Next Video �
 
 ---
 
+## 📹 Video 
+
+
+
+
+https://github.com/user-attachments/assets/d73bf048-fec3-4716-8101-08d26a40ef28
+
+
+
+
+
+
 ## 🧠 Technical Journey
 Building this was a process of **iteration and reverse-engineering**:
 
